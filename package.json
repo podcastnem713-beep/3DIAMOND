@@ -1,0 +1,42 @@
+{
+  "name": "3diamond-mitsubishi-website",
+  "version": "1.0.0",
+  "description": "Professional website for 3Diamond Mitsubishi automotive services",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve -s . -l 3000",
+    "build": "echo 'Building for production...' && npm run optimize",
+    "optimize": "echo 'Optimizing assets...'",
+    "dev": "npx live-server --port=3000 --open=/index.html",
+    "test": "echo 'No tests specified'",
+    "lint": "echo 'No linting configured'",
+    "deploy:vercel": "npx vercel --prod",
+    "deploy:netlify": "echo 'Deploy to Netlify'",
+    "analyze": "npx lighthouse http://localhost:3000 --output=html --output-path=./lighthouse-report.html"
+  },
+  "keywords": [
+    "automotive",
+    "mitsubishi",
+    "services",
+    "website",
+    "kenya",
+    "nairobi"
+  ],
+  "author": "3Diamond Mitsubishi",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "serve": "^14.2.1",
+    "lighthouse": "^11.0.0",
+    "vercel": "^32.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/3diamond-mitsubishi.git"
+  },
+  "homepage": "https://3diamondmitsubishi.com"
+}

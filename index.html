@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3Diamond Mitsubishi - Premium Automotive Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="scripts/animations.js" defer></script>
+</head>
+<body>
+    <!-- Theme Toggle -->
+    <button class="theme-toggle" id="theme-toggle">
+        <svg width="24" height="24" viewBox="0 0 24 24">
+            <path d="M12 2v2m0 16v2M4 12H2m20 0h-2m-2.05-6.95L19.07 4m-14.14 0l1.12 1.12M4 20l1.12-1.12m14.14 0L18.07 20"/>
+        </svg>
+    </button>
+
+    <!-- Floating Action Button -->
+    <div class="fab">
+        <button class="fab-button chat-toggle">
+            <svg viewBox="0 0 24 24" width="24" height="24">
+                <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/>
+            </svg>
+        </button>
+        <button class="fab-button whatsapp">
+            <svg viewBox="0 0 24 24" width="24" height="24">
+                <path d="M20.4 3.6C18.2 1.3 15.2 0 12 0 5.4 0 0 5.4 0 12c0 2.1.5 4.2 1.4 6L0 24l6.2-1.4c1.8.9 3.8 1.4 5.8 1.4 6.6 0 12-5.4 12-12 0-3.2-1.3-6.2-3.6-8.4z"/>
+            </svg>
+        </button>
+        <button class="fab-button phone">
+            <svg viewBox="0 0 24 24" width="24" height="24">
+                <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/>
+            </svg>
+        </button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="Mistubishi logo.jpeg" alt="3Diamond Mitsubishi Logo" class="logo-image">
+                <svg class="logo-svg" viewBox="0 0 200 60" fill="none">
+                    <text x="10" y="40" font-family="Montserrat" font-weight="800" font-size="24" fill="#E50914">3Diamond</text>
+                    <text x="10" y="55" font-family="Inter" font-weight="400" font-size="12" fill="#C0C0C0">Mitsubishi</text>
+                </svg>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#customize" class="nav-link">Customize</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    
+
+    <!-- Interactive Car Diagram -->
+    <!-- Moved full implementation below after Testimonials -->
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <img src="pichero1.jpg" alt="Premium automotive service background" class="hero-bg-image">
+            <div class="gradient-overlay"></div>
+            <div class="particles" id="particles"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-logo">
+                <h1 class="logo-text">3Diamond Mitsubishi</h1>
+                <p class="logo-subtitle">Premium Automotive Excellence</p>
+            </div>
+            <p class="hero-description">
+                Experience the pinnacle of automotive service with our cutting-edge repairs, 
+                diagnostics, and customization solutions for your Mitsubishi. With other brands eg Toyota, VW and others.
+            </p>
+            <button class="cta-button" id="cta-button">
+                <span class="button-text">Book Service</span>
+                <div class="button-fill"></div>
+            </button>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Comprehensive automotive solutions tailored to your needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-service="repairs">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Expert Repairs</h3>
+                    <p class="service-description">Professional repair services using genuine Mitsubishi parts and cutting-edge diagnostic tools.</p>
+                    <div class="service-hover-line"></div>
+                </div>
+                
+                <div class="service-card" data-service="diagnostics">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 12l2 2 4-4"/>
+                            <path d="M21 12c-1 0-3-1-3-3s2-3 3-3 3 1 3 3-2 3-3 3"/>
+                            <path d="M3 12c1 0 3-1 3-3s-2-3-3-3-3 1-3 3 2 3 3 3"/>
+                            <path d="M12 3c0 1-1 3-3 3s-3-2-3-3 1-3 3-3 3 2 3 3"/>
+                            <path d="M12 21c0-1 1-3 3-3s3 2 3 3-1 3-3 3-3-2-3-3"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Advanced Diagnostics</h3>
+                    <p class="service-description">State-of-the-art diagnostic equipment to identify and resolve complex automotive issues.</p>
+                    <div class="service-hover-line"></div>
+                </div>
+                
+                <div class="service-card" data-service="customization">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Customization</h3>
+                    <p class="service-description">Transform your Mitsubishi with our premium customization and modification services.</p>
+                    <div class="service-hover-line"></div>
+                </div>
+                
+                <div class="service-card" data-service="maintenance">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="3"/>
+                            <path d="M12 1v6m0 6v6m11-7h-6m-6 0H1"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Preventive Maintenance</h3>
+                    <p class="service-description">Keep your vehicle in peak condition with our comprehensive maintenance programs.</p>
+                    <div class="service-hover-line"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Paint Spray Section -->
+    <section id="customize" class="paint-spray">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Customize Your Ride</h2>
+                <p class="section-subtitle">Paint your vision with our interactive customization tool</p>
+            </div>
+            <div class="paint-container">
+                <div class="paint-controls">
+                    <div class="color-palette">
+                        <div class="color-option active" data-color="#E50914" style="background: #E50914;"></div>
+                        <div class="color-option" data-color="#0A0A0A" style="background: #0A0A0A;"></div>
+                        <div class="color-option" data-color="#C0C0C0" style="background: #C0C0C0;"></div>
+                        <div class="color-option" data-color="#FFFFFF" style="background: #FFFFFF;"></div>
+                        <div class="color-option" data-color="#FFD700" style="background: #FFD700;"></div>
+                        <div class="color-option" data-color="#0066CC" style="background: #0066CC;"></div>
+                    </div>
+                    <div class="brush-controls">
+                        <label for="brush-size">Brush Size:</label>
+                        <input type="range" id="brush-size" min="5" max="50" value="20">
+                    </div>
+                    <button class="clear-canvas" id="clear-canvas">Clear Canvas</button>
+                </div>
+                <div class="canvas-container">
+                    <canvas id="paint-canvas" width="600" height="400"></canvas>
+                    <div class="car-silhouette"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery" aria-labelledby="gallery-title">
+        <div class="container">
+            <div class="section-header">
+                <h2 id="gallery-title" class="section-title">Our Work Gallery</h2>
+                <p class="section-subtitle">Showcasing our premium automotive services and results</p>
+            </div>
+            <div class="gallery-grid" role="list">
+                <figure class="gallery-item" role="listitem">
+                    <img src="pichero1.jpg" alt="Premium automotive service showcase" loading="lazy">
+                    <figcaption>Professional Service Excellence</figcaption>
+                </figure>
+                <figure class="gallery-item" role="listitem">
+                    <img src="shoot.JPEG" alt="Advanced automotive diagnostics and repair" loading="lazy">
+                    <figcaption>Advanced Diagnostics & Repair</figcaption>
+                </figure>
+                <figure class="gallery-item gallery-video" role="listitem">
+                    <video 
+                        preload="metadata" 
+                        poster="shoot.JPEG" 
+                        muted 
+                        playsinline
+                        loop
+                        id="mechanical-video"
+                        style="width: 100%; height: auto; display: block; cursor: pointer;">
+                        <source src="Session.mp4" type="video/mp4">
+                        <source src="Session.webm" type="video/webm">
+                        <source src="Session.ogv" type="video/ogg">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="video-overlay">
+                        <div class="play-button">▶</div>
+                    </div>
+                    <figcaption>Mechanical Service Process (15s preview)</figcaption>
+                </figure>
+                <figure class="gallery-item gallery-video" role="listitem">
+                    <video 
+                        preload="metadata" 
+                        poster="engine.jpeg" 
+                        muted 
+                        playsinline
+                        loop
+                        id="session-video"
+                        style="width: 100%; height: auto; display: block; cursor: pointer;">
+                        <source src="Session.mp4" type="video/mp4">
+                        <source src="Session.webm" type="video/webm">
+                        <source src="Session.ogv" type="video/ogg">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="video-overlay">
+                        <div class="play-button">▶</div>
+                    </div>
+                    <figcaption>Session.mp4 and Pro workbench</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Our Mission & Vision</h2>
+                    <p class="about-description">
+                        At 3Diamond Mitsubishi, we're committed to delivering unparalleled automotive excellence. 
+                        Our mission is to provide cutting-edge services that exceed expectations while maintaining 
+                        the highest standards of quality and innovation.
+                    </p>
+                    <p class="about-description">
+                        We envision a future where every Mitsubishi owner experiences the perfect blend of 
+                        performance, reliability, and personalized service. Our team of certified technicians 
+                        combines decades of experience with the latest automotive technology.
+                    </p>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number">500+</div>
+                            <div class="stat-label">Cars Serviced</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">15+</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">98%</div>
+                            <div class="stat-label">Customer Satisfaction</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <div class="mitsubishi-model"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Our Customers Say</h2>
+                <p class="section-subtitle">Trusted by Mitsubishi enthusiasts worldwide</p>
+            </div>
+            <div class="testimonials-container">
+                <div class="testimonial-card" aria-label="Testimonial from Sarah Johnson">
+                    <div class="testimonial-content">
+                        <div class="testimonial-header">
+                            <img class="testimonial-avatar" src="sarah.jfif" alt="Photo of Sarah Okafor" loading="lazy" />
+                            <div class="testimonial-meta">
+                                <div class="author-name">Sarah Okafor</div>
+                                <div class="author-role">Eclipse Owner</div>
+                                <div class="testimonial-rating" aria-label="5 out of 5 stars">★★★★★</div>
+                            </div>
+                        </div>
+                        <p class="testimonial-text">
+                            "Exceptional service and attention to detail. My Mitsubishi has never run better!"
+                        </p>
+                    </div>
+                </div>
+                <div class="testimonial-card" aria-label="Testimonial from Michael Chen">
+                    <div class="testimonial-content">
+                        <div class="testimonial-header">
+                            <img class="testimonial-avatar" src="point2.jpg" alt="Photo of Michael Kipchoge" loading="lazy" />
+                            <div class="testimonial-meta">
+                                <div class="author-name">Michael Kipchoge</div>
+                                <div class="author-role">Lancer Evolution Owner</div>
+                                <div class="testimonial-rating" aria-label="5 out of 5 stars">★★★★★</div>
+                            </div>
+                        </div>
+                        <p class="testimonial-text">
+                            "The customization work exceeded my expectations. Truly premium service."
+                        </p>
+                    </div>
+                </div>
+                <div class="testimonial-card" aria-label="Testimonial from Emily Rodriguez">
+                    <div class="testimonial-content">
+                        <div class="testimonial-header">
+                            <img class="testimonial-avatar" src="images.jfif" alt="Photo of Emily Nkosi" loading="lazy" />
+                            <div class="testimonial-meta">
+                                <div class="author-name">Emily Nkosi</div> 
+                                <div class="author-role">Outlander Owner</div>
+                                <div class="testimonial-rating" aria-label="5 out of 5 stars">★★★★★</div>
+                            </div>
+                        </div>
+                        <p class="testimonial-text">
+                            "Professional, reliable, and honest. I trust them with all my automotive needs."
+                        </p>
+                    </div>
+                </div>
+                <div class="testimonial-card" aria-label="Testimonial from Daniel Okoye">
+                    <div class="testimonial-content">
+                        <div class="testimonial-header">
+                            <img class="testimonial-avatar" src="pil.jpg" alt="Photo of Daniel Okoye" loading="lazy" />
+                            <div class="testimonial-meta">
+                                <div class="author-name">Daniel Okoye</div>
+                                <div class="author-role">Pajero Owner</div>
+                                <div class="testimonial-rating" aria-label="5 out of 5 stars">★★★★★</div>
+                            </div>
+                        </div>
+                        <p class="testimonial-text">
+                            "Booked online and got same-day diagnostics. The team kept me updated at every step."
+                        </p>
+                    </div>
+                </div>
+                <div class="testimonial-card" aria-label="Testimonial from Aisha Khan">
+                    <div class="testimonial-content">
+                        <div class="testimonial-header">
+                            <img class="testimonial-avatar" src="black man.jpg" alt="Photo of Aisha Khan" loading="lazy" />
+                            <div class="testimonial-meta">
+                                <div class="author-name">Aisha Khan</div>
+                                <div class="author-role">ASX Owner</div>
+                                <div class="testimonial-rating" aria-label="5 out of 5 stars">★★★★★</div>
+                            </div>
+                        </div>
+                        <p class="testimonial-text">
+                            "Clean shop, friendly staff, and the red-on-black theme is so sleek!"
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap Timeline -->
+    <section id="roadmap" class="roadmap" aria-labelledby="roadmap-title">
+        <div class="container">
+            <div class="section-header">
+                <h2 id="roadmap-title" class="section-title">Your Service Journey</h2>
+                <p class="section-subtitle">Follow the path from booking to completion</p>
+            </div>
+            <div class="road">
+                <div class="road-line"></div>
+                <div class="car-icon" aria-hidden="true">
+                    <svg viewBox="0 0 64 32" width="64" height="32">
+                        <rect x="8" y="12" width="48" height="10" rx="4" fill="#E50914"/>
+                        <circle cx="18" cy="26" r="4" fill="#C0C0C0"/>
+                        <circle cx="46" cy="26" r="4" fill="#C0C0C0"/>
+                    </svg>
+                </div>
+                <div class="road-stops">
+                    <div class="stop" data-target="#services">
+                        <h4>Services</h4>
+                        <p>Choose from repairs, diagnostics, customization, and more.</p>
+                    </div>
+                    <div class="stop" data-target="#gallery">
+                        <h4>Gallery</h4>
+                        <p>See our workmanship and quality results.</p>
+                    </div>
+                    <div class="stop" data-target="#contact">
+                        <h4>Contact</h4>
+                        <p>Book your appointment in seconds.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Car Diagram -->
+    <section id="diagram" class="car-diagram-section" aria-labelledby="diagram-title">
+        <div class="container">
+            <h2 id="diagram-title" class="section-title">Interactive Vehicle Inspection</h2>
+            <div class="car-diagram" role="img" aria-label="Interactive car diagram with clickable hotspots">
+                <img
+                    class="car-base"
+                    alt="Side silhouette of a sleek car for interactive inspection"
+                    src="data:image/svg+xml;utf8,<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 500'>
+  <defs>
+    <!-- Enhanced gradients for realistic car -->
+    <linearGradient id='carBodyGrad' x1='0%' y1='0%' x2='100%' y2='100%'>
+      <stop offset='0%' stop-color='%23E50914'/>
+      <stop offset='30%' stop-color='%23CC0812'/>
+      <stop offset='70%' stop-color='%23B3070F'/>
+      <stop offset='100%' stop-color='%2399060C'/>
+    </linearGradient>
+    <linearGradient id='windowGrad' x1='0%' y1='0%' x2='100%' y2='100%'>
+      <stop offset='0%' stop-color='%23555'/>
+      <stop offset='50%' stop-color='%23333'/>
+      <stop offset='100%' stop-color='%23111'/>
+    </linearGradient>
+    <linearGradient id='wheelGrad' x1='0%' y1='0%' x2='100%' y2='100%'>
+      <stop offset='0%' stop-color='%23444'/>
+      <stop offset='100%' stop-color='%23000'/>
+    </linearGradient>
+    <linearGradient id='rimGrad' x1='0%' y1='0%' x2='100%' y2='100%'>
+      <stop offset='0%' stop-color='%23CCC'/>
+      <stop offset='50%' stop-color='%23999'/>
+      <stop offset='100%' stop-color='%23666'/>
+    </linearGradient>
+    <radialGradient id='shadowGrad' cx='50%' cy='100%' r='100%'>
+      <stop offset='0%' stop-color='%23000' stop-opacity='0.1'/>
+      <stop offset='50%' stop-color='%23000' stop-opacity='0.3'/>
+      <stop offset='100%' stop-color='%23000' stop-opacity='0.5'/>
+    </radialGradient>
+    <filter id='glow'>
+      <feGaussianBlur stdDeviation='2' result='coloredBlur'/>
+      <feMerge>
+        <feMergeNode in='coloredBlur'/>
+        <feMergeNode in='SourceGraphic'/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <rect width='1200' height='500' fill='%23000000' opacity='0'/>
+  
+  <!-- Enhanced ground shadow -->
+  <ellipse cx='600' cy='400' rx='450' ry='50' fill='url(%23shadowGrad)'/>
+  
+  <!-- Main car body with realistic proportions -->
+  <g transform='translate(0, -20)'>
+    <!-- Car body shadow for depth -->
+    <path d='M160 340 C 230 280, 320 240, 480 230 C 630 220, 780 220, 920 250 C 980 265, 1060 280, 1100 320 L 1140 340 L 1140 360 L 1020 360 C 1000 320, 970 300, 920 295 L 380 300 C 320 305, 280 320, 250 360 L 160 360 Z' 
+          fill='%23000' opacity='0.3' transform='translate(5, 5)'/>
+    
+    <!-- Main car body -->
+    <path d='M160 340 C 230 280, 320 240, 480 230 C 630 220, 780 220, 920 250 C 980 265, 1060 280, 1100 320 L 1140 340 L 1140 360 L 1020 360 C 1000 320, 970 300, 920 295 L 380 300 C 320 305, 280 320, 250 360 L 160 360 Z' 
+          fill='url(%23carBodyGrad)' stroke='%23E50914' stroke-opacity='0.8' stroke-width='2' filter='url(%23glow)'/>
+    
+    <!-- Front hood detail -->
+    <path d='M160 340 C 200 320, 250 300, 320 290 C 380 285, 420 285, 480 290' 
+          stroke='%23B3070F' stroke-width='2' fill='none' opacity='0.8'/>
+    
+    <!-- Rear hood detail -->
+    <path d='M920 250 C 960 245, 1000 250, 1040 260 C 1060 265, 1080 275, 1100 290' 
+          stroke='%23B3070F' stroke-width='2' fill='none' opacity='0.8'/>
+    
+    <!-- Windshield -->
+    <path d='M480 230 C 610 220, 740 220, 870 240 L 890 275 L 630 270 L 470 275 Z' 
+          fill='url(%23windowGrad)' stroke='%23CCC' stroke-width='1' opacity='0.9'/>
+    
+    <!-- Side windows -->
+    <path d='M470 275 C 480 275, 630 270, 650 270 C 680 270, 690 275, 890 275' 
+          stroke='%23CCC' stroke-width='2' fill='none' opacity='0.7'/>
+    
+    <!-- Front grille with horizontal slats -->
+    <rect x='160' y='340' width='50' height='25' rx='5' fill='%23333' stroke='%23666' stroke-width='1'/>
+    <line x1='170' y1='348' x2='200' y2='348' stroke='%23666' stroke-width='1.5'/>
+    <line x1='170' y1='353' x2='200' y2='353' stroke='%23666' stroke-width='1.5'/>
+    <line x1='170' y1='358' x2='200' y2='358' stroke='%23666' stroke-width='1.5'/>
+    <line x1='170' y1='363' x2='200' y2='363' stroke='%23666' stroke-width='1.5'/>
+    
+    <!-- Headlights -->
+    <circle cx='220' cy='330' r='18' fill='%23FFD700' opacity='0.9' filter='url(%23glow)'/>
+    <circle cx='220' cy='330' r='10' fill='%23FFF' opacity='0.8'/>
+    <circle cx='260' cy='330' r='18' fill='%23FFD700' opacity='0.9' filter='url(%23glow)'/>
+    <circle cx='260' cy='330' r='10' fill='%23FFF' opacity='0.8'/>
+    
+    <!-- Fog lights in bumper -->
+    <circle cx='190' cy='355' r='6' fill='%23FFD700' opacity='0.7'/>
+    <circle cx='230' cy='355' r='6' fill='%23FFD700' opacity='0.7'/>
+    
+    <!-- Side mirror -->
+    <ellipse cx='520' cy='290' rx='8' ry='15' fill='url(%23carBodyGrad)' stroke='%23B3070F' stroke-width='1'/>
+    
+    <!-- Door handles -->
+    <circle cx='520' cy='320' r='4' fill='%23666'/>
+    <circle cx='880' cy='320' r='4' fill='%23666'/>
+    
+    <!-- Body lines for realism -->
+    <path d='M380 300 L 920 295' stroke='%23B3070F' stroke-width='1' opacity='0.6'/>
+    <path d='M320 290 L 1040 260' stroke='%23B3070F' stroke-width='1' opacity='0.6'/>
+    
+    <!-- Taillights -->
+    <circle cx='1080' cy='320' r='15' fill='%23FF0000' opacity='0.9' filter='url(%23glow)'/>
+    <circle cx='1080' cy='320' r='8' fill='%23FF6666' opacity='0.7'/>
+    
+    <!-- Enhanced wheels with 5-spoke design -->
+    <!-- Front wheel -->
+    <g transform='translate(380, 360)'>
+      <circle cx='0' cy='0' r='65' fill='url(%23wheelGrad)' stroke='%23555' stroke-width='4'/>
+      <circle cx='0' cy='0' r='45' fill='url(%23rimGrad)' stroke='%23AAA' stroke-width='2'/>
+      <circle cx='0' cy='0' r='25' fill='%23666' stroke='%23DDD' stroke-width='1'/>
+      <circle cx='0' cy='0' r='8' fill='%23999'/>
+      <!-- 5-spoke design -->
+      <g stroke='%23AAA' stroke-width='2' opacity='0.8'>
+        <line x1='0' y1='-25' x2='0' y2='25'/>
+        <line x1='-20' y1='-15' x2='20' y2='15'/>
+        <line x1='20' y1='-15' x2='-20' y2='15'/>
+        <line x1='-18' y1='-18' x2='18' y2='18'/>
+        <line x1='18' y1='-18' x2='-18' y2='18'/>
+      </g>
+    </g>
+    
+    <!-- Rear wheel -->
+    <g transform='translate(920, 360)'>
+      <circle cx='0' cy='0' r='65' fill='url(%23wheelGrad)' stroke='%23555' stroke-width='4'/>
+      <circle cx='0' cy='0' r='45' fill='url(%23rimGrad)' stroke='%23AAA' stroke-width='2'/>
+      <circle cx='0' cy='0' r='25' fill='%23666' stroke='%23DDD' stroke-width='1'/>
+      <circle cx='0' cy='0' r='8' fill='%23999'/>
+      <!-- 5-spoke design -->
+      <g stroke='%23AAA' stroke-width='2' opacity='0.8'>
+        <line x1='0' y1='-25' x2='0' y2='25'/>
+        <line x1='-20' y1='-15' x2='20' y2='15'/>
+        <line x1='20' y1='-15' x2='-20' y2='15'/>
+        <line x1='-18' y1='-18' x2='18' y2='18'/>
+        <line x1='18' y1='-18' x2='-18' y2='18'/>
+      </g>
+    </g>
+    
+    <!-- Roof antenna -->
+    <line x1='700' y1='230' x2='700' y2='220' stroke='%23666' stroke-width='2'/>
+    <circle cx='700' cy='218' r='2' fill='%23666'/>
+    
+    <!-- Body highlight line -->
+    <path d='M230 310 Q 430 250 800 245' stroke='%23FF4444' stroke-opacity='0.6' stroke-width='3' fill='none'/>
+  </g>
+</svg>" />
+                <button class="hotspot" data-part="engine" style="top: 42%; left: 28%;" aria-label="Engine hotspot"></button>
+                <button class="hotspot" data-part="wheels" style="top: 72%; left: 20%;" aria-label="Front wheel hotspot"></button>
+                <button class="hotspot" data-part="wheels" style="top: 72%; left: 70%;" aria-label="Rear wheel hotspot"></button>
+                <button class="hotspot" data-part="brakes" style="top: 62%; left: 74%;" aria-label="Brake hotspot"></button>
+                <button class="hotspot" data-part="interior" style="top: 48%; left: 50%;" aria-label="Interior hotspot"></button>
+            </div>
+            <div class="hotspot-tooltip" id="hotspot-tooltip" role="status" aria-live="polite"></div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq" aria-labelledby="faq-title">
+        <div class="container">
+            <div class="section-header">
+                <h2 id="faq-title" class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Quick answers to common questions</p>
+            </div>
+            <div class="accordion" role="tablist">
+                <div class="accordion-item">
+                    <button class="accordion-trigger" aria-expanded="false" aria-controls="faq-panel-1" id="faq-tab-1">
+                        How long does a typical service take?
+                    </button>
+                    <div id="faq-panel-1" class="accordion-panel" role="region" aria-labelledby="faq-tab-1">
+                        <p>Most services take between 2-4 hours. Complex diagnostics or custom work may require more time. We’ll give you an accurate estimate on arrival.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-trigger" aria-expanded="false" aria-controls="faq-panel-2" id="faq-tab-2">
+                        Do you offer warranty on repairs?
+                    </button>
+                    <div id="faq-panel-2" class="accordion-panel" role="region" aria-labelledby="faq-tab-2">
+                        <p>Yes. We provide a 12-month or 12,000-mile warranty (whichever comes first) on eligible repairs and parts.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-trigger" aria-expanded="false" aria-controls="faq-panel-3" id="faq-tab-3">
+                        Do you use genuine Mitsubishi parts?
+                    </button>
+                    <div id="faq-panel-3" class="accordion-panel" role="region" aria-labelledby="faq-tab-3">
+                        <p>We use OEM Mitsubishi parts whenever requested or recommended. We also offer high-quality aftermarket options depending on your budget and goals.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-trigger" aria-expanded="false" aria-controls="faq-panel-4" id="faq-tab-4">
+                        Can I wait on-site during the service?
+                    </button>
+                    <div id="faq-panel-4" class="accordion-panel" role="region" aria-labelledby="faq-tab-4">
+                        <p>Absolutely. Our lounge area includes Wi‑Fi, refreshments, and a live view of your vehicle’s status.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Booking Section -->
+    <section id="contact" class="booking">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Book Your Service</h2>
+                <p class="section-subtitle">Schedule your appointment with our expert technicians</p>
+            </div>
+            <div class="booking-form-container">
+                <form class="booking-form" id="booking-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="car-model">Car Model</label>
+                        <select id="car-model" name="car-model" required>
+                            <option value="">Select your Mitsubishi model</option>
+                            <option value="eclipse">Eclipse</option>
+                            <option value="lancer">Lancer</option>
+                            <option value="outlander">Outlander</option>
+                            <option value="mirage">Mirage</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Service Needed</label>
+                        <select id="service" name="service" required>
+                            <option value="">Select service type</option>
+                            <option value="repair">Repair</option>
+                            <option value="diagnostic">Diagnostic</option>
+                            <option value="customization">Customization</option>
+                            <option value="maintenance">Maintenance</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Preferred Date</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Additional Details</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Describe any specific issues or requirements..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">
+                        <span class="button-text">Book Appointment</span>
+                        <div class="button-fill"></div>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-line"></div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <h3>3Diamond Mitsubishi</h3>
+                        <p>Premium Automotive Excellence</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Repairs</a></li>
+                        <li><a href="#services">Diagnostics</a></li>
+                        <li><a href="#services">Customization</a></li>
+                        <li><a href="#services">Maintenance</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li> Kilimani</li>
+                        <li>Nairobi City, Kilimani</li>
+                        <li>Phone: (+254) 792248604</li>
+                        <li>Email: 3diamondmitubishi@gmail.com</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a id="social-facebook" class="social-link icon-facebook" href="#" target="_blank" rel="noopener" aria-label="Open Facebook" data-platform="facebook" data-tooltip="Facebook">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M22.675 0h-21.35C.595 0 0 .595 0 1.326v21.348C0 23.406.595 24 1.326 24h11.494v-9.294H9.691V11.01h3.129V8.414c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.796.715-1.796 1.763v2.312h3.591l-.467 3.696h-3.124V24h6.127C23.406 24 24 23.406 24 22.674V1.326C24 .595 23.406 0 22.675 0z"/>
+                            </svg>
+                        </a>
+                        <a id="social-whatsapp" class="social-link icon-whatsapp" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" data-platform="whatsapp" data-tooltip="WhatsApp">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M20.52 3.48A11.76 11.76 0 0012.04 0C5.5 0 .28 5.22.28 11.66c0 2.06.54 4.06 1.57 5.83L0 24l6.7-1.74a11.7 11.7 0 005.34 1.36h.01c6.54 0 11.86-5.22 11.86-11.66 0-3.12-1.22-6.05-3.39-8.22zM12.04 21.3h-.01a9.63 9.63 0 01-4.92-1.35l-.35-.2-3.98 1.03 1.06-3.87-.22-.36a9.52 9.52 0 01-1.46-5.05c0-5.3 4.35-9.6 9.69-9.6 2.59 0 5.03 1 6.86 2.82a9.5 9.5 0 012.84 6.78c0 5.3-4.35 9.6-9.69 9.6zm5.6-7.2c-.3-.15-1.78-.88-2.06-.98-.27-.1-.47-.15-.66.15-.19.3-.75.98-.92 1.17-.17.2-.34.23-.63.08-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.65-2.04-.17-.29-.02-.45.13-.59.13-.13.29-.35.43-.53.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.53-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.66-.5-.17-.01-.37-.01-.57-.01-.2 0-.52.08-.8.37-.27.29-1.05 1.03-1.05 2.52 0 1.49 1.08 2.93 1.23 3.13.15.2 2.13 3.25 5.16 4.54.72.31 1.28.5 1.72.64.72.23 1.37.2 1.89.12.58-.09 1.77-.73 2.02-1.43.25-.7.25-1.31.17-1.45-.08-.13-.27-.2-.57-.35z"/>
+                            </svg>
+                        </a>
+                        <a id="social-email" class="social-link icon-email" href="#" aria-label="Send Email" data-platform="email" data-tooltip="Email">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 13.5L0 6V4l12 7.5L24 4v2l-12 7.5zM0 8v12h24V8l-12 7.5L0 8z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 3Diamond Mitsubishi. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-actions">
+        <!-- Quick Call Button -->
+        <div class="fab fab-call" id="fab-call" title="Call Now">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+        </div>
+        
+        <!-- WhatsApp Button -->
+        <div class="fab fab-whatsapp" id="fab-whatsapp" title="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
+            </svg>
+        </div>
+        
+        <!-- Email Button -->
+        <div class="fab fab-email" id="fab-email" title="Send Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+            </svg>
+        </div>
+        
+        <!-- Back to Top Button -->
+        <div class="fab fab-top" id="fab-top" title="Back to Top">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="18,15 12,9 6,15"/>
+            </svg>
+        </div>
+        
+        <!-- Main FAB Toggle -->
+        <div class="fab fab-main" id="fab-main">
+            <svg class="fab-icon-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="12" y1="5" x2="12" y2="19"/>
+                <line x1="5" y1="12" x2="19" y2="12"/>
+            </svg>
+            <svg class="fab-icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="18" y1="6" x2="6" y2="18"/>
+                <line x1="6" y1="6" x2="18" y2="18"/>
+            </svg>
+        </div>
+    </div>
+
+    <!-- Live Chat Widget -->
+    <div class="chat-widget" id="chat-widget">
+        <div class="chat-toggle" id="chat-toggle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+        </div>
+        <div class="chat-window" id="chat-window">
+            <div class="chat-header">
+                <h4>Live Support</h4>
+                <button class="chat-close" id="chat-close">&times;</button>
+            </div>
+            <div class="chat-messages" id="chat-messages">
+                <div class="chat-message bot">
+                    <p>Hello! How can we help you today?</p>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" placeholder="Type your message..." id="chat-input">
+                <button id="chat-send">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
